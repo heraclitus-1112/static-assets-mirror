@@ -1,0 +1,10 @@
+{
+  "schema": "s7-encrypted-recovery-mirror/v1",
+  "label": "s11-sv2clean-2026-12-09",
+  "generated_at_utc": "2026-12-09T13:40:38.307909+00:00",
+  "artifact": "recovery-bundle.enc",
+  "size_bytes": 65536,
+  "sha256": "98386d5a6f5e1a9f5eaff8e613eaeb44096a7b66b1370747e9a6362f6e6734a3",
+  "cipher": "AES-256-GCM + PBKDF2-HMAC-SHA256",
+  "note": "Ciphertext-only mirror; passphrase is never stored on the mirror host."
+}
